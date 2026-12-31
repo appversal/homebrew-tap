@@ -3,7 +3,7 @@ cask "appstorys-cli" do
   name "appstorys-cli"
   desc "Finds, checks and fixes AppStorys SDK instrumentation in a mobile app"
   homepage "https://github.com/appversal/appstorys-cli"
-  version "1.0.3"
+  version "1.0.4"
 
   livecheck do
     skip "Auto-generated on release."
@@ -14,22 +14,22 @@ cask "appstorys-cli" do
   on_macos do
     on_intel do
       url "https://github.com/appversal/appstorys-cli/releases/download/v#{version}/appstorys-cli_#{version}_darwin_amd64.tar.gz"
-      sha256 "fdaa85932a39401f72e3569b5153b4c37ac14564e142fd5a02dbab7a652b21c2"
+      sha256 "aaf36acacf4bd63495443101d0588847ad65431169f4014807bf8edb58a1af26"
     end
     on_arm do
       url "https://github.com/appversal/appstorys-cli/releases/download/v#{version}/appstorys-cli_#{version}_darwin_arm64.tar.gz"
-      sha256 "5db68a0de6a354610eb4e747ae3c1dc3d51c23ff636d7ceec399744c55267c19"
+      sha256 "70eed67a2aceefeda9b4fa2842c7516aba959c384889a7ec1bf7a902a727ba03"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/appversal/appstorys-cli/releases/download/v#{version}/appstorys-cli_#{version}_linux_amd64.tar.gz"
-      sha256 "31098680c95fd62dfd9d7a1a65fcebbb799f66532410f5b9981794c63fa9c4d2"
+      sha256 "dc150d7483da9532b11b5adef5f8118b790a30dd5a01384f5787744c8cf40126"
     end
     on_arm do
       url "https://github.com/appversal/appstorys-cli/releases/download/v#{version}/appstorys-cli_#{version}_linux_arm64.tar.gz"
-      sha256 "feecf7d478357163bb70163bef7e5ef90488a71f143e7853b7f781d954f44b2e"
+      sha256 "6948f078e16a7656b036213350b9397e9d11719790a6009a8a6609057fd24e53"
     end
   end
 
